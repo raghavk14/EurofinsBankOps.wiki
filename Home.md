@@ -32,6 +32,6 @@ The application can be cloned\downloaded and compiled to run.
 * Dependency Inversion - Bank is injected with ITokenDistributor type at the runtime through its constructor
 
 ### Coding standards  
-* Code structuring - Code constructs are properly grouped under various packages\libraries, namesapces, classes * Naming - Camel cased naming is followed. Names are kept simple, relevant and readable 
+* Code structuring - Code constructs are properly grouped under various packages\libraries, namesapces, classes. * Naming - Camel cased naming is followed. Names are kept simple, relevant and readable. 
 * Commenting standards - Inbuilt VS IDE code commenting features used for classes, methods, interfaces etc..
 * Unit testing - Exhaustive list of unit tests are written. TDD is followed. 
