@@ -9,12 +9,12 @@ For detailed understanding of every part\feature of the application, requested t
 
 ## Assumptions made
 
-Since it was suggested to not use any 3rd party libraries, I haven't used any DB, Caching related package for maintaining the application state. So used singleton pattern solely for this purpose.
+Since it was suggested to not use any 3rd party libraries, I haven't used any DB, Caching related packages for maintaining the application state. So used singleton pattern solely for this purpose.
 
 The application follows the 'Producer\Consumer' model, hence it is required to ensure synchronisation. To keep the things simple I have made least use of locks or synchronisation constructs.
 
 ## Basic features
-* Application allows the bank to dynamically set (scale up\scale down) the counters.
+* Application allows the bank to dynamically set (scale up\scale down) the number of counters.
 * The tokens are generated for various type of operations, such as deposit, withdraw, others in the 
   chronological order. Ex. D1,D2,W1,W2,W3,O1,O2 etc...
 * The application provides the display of dashboard of counters and their tokens.
