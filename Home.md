@@ -21,5 +21,12 @@ The application can be cloned\downloaded and compiled to run.
 ### Patterns:
 * Factory method - For generating various types of tokens
 * Singleton - Vending machine, maintains the token list.
+* Strategy - ITokenDistributor - It have various implementations (Uniform token distribution, Priority based 
+             token distribution to counters). Bank will perform this distribution based on the type of 
+             distributor injected at runtime.
 
-
+### Principles
+* Single Responsibility - Vending machine, Counters, Tokens
+* Open-Closed - Counter, Token
+* Interface Segregation - IBank, ITokenDistributor
+* Dependency Inversion - Bank is injected with ITokenDistributor type at the runtime through its constructory
