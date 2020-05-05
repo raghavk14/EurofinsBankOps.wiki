@@ -21,7 +21,7 @@ The application follows the 'Producer\Consumer' model, hence it is required to e
 * The application automatically updates this dashboard as and when the tokens in the counters are processed.
 * The counters entertain only one token at a time through their dedicated queues.
 * The bank will not let the tokens of monetory transactions processed in non-monetory counters and vice versa.
-* Tokens at the counters will be reset at 12:00 AM everyday
+* Token numbers will be reset at 12:00 AM everyday
 
 ## Design standards followed
 ### Patterns:
