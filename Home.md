@@ -4,3 +4,17 @@
 This is a simple console based application developed with .Net core 2.1 framework. No 3rd party libraries are used in this.
 
 The application can be cloned\downloaded and compiled to run.
+
+## Assumptions made
+
+## Basic features
+* Application allows the bank to dynamically set (scale up\scale down) the counters.
+* The tokens are generated for various type of operations, such as deposit, withdraw, others in the 
+  chronological order. Ex. D1,D2,W1,W2,W3,O1,O2 etc...
+* The application provides the display of dashboard of counters and their tokens.
+* The application automatically updates this dashboard as and when the tokens in the counters are processed.
+* The counters entertain only one token at a time through their dedicated queues.
+* The bank will not let the tokens of monetory transactions processed in non-monetory counters and vice versa.
+* Tokens at the counters will be reset at 12:00 AM everyday
+
+
