@@ -5,7 +5,13 @@ This is a simple console based application developed with .Net core 2.1 framewor
 
 The application can be cloned\downloaded and compiled to run.
 
+For detailed understanding of every part\feature of the application, requested to go through the unit tests.
+
 ## Assumptions made
+
+Since it was suggested to not use any 3rd party libraries, I haven't used any DB, Caching related package for maintaining the application state. So used singleton pattern solely for this purpose.
+
+The application follows the 'Producer\Consumer' model, hence it is required to ensure synchronisation. To keep the things simple I have made least use of locks or synchronisation constructs.
 
 ## Basic features
 * Application allows the bank to dynamically set (scale up\scale down) the counters.
@@ -32,6 +38,8 @@ The application can be cloned\downloaded and compiled to run.
 * Dependency Inversion - Bank is injected with ITokenDistributor type at the runtime through its constructor
 
 ### Coding standards  
-* Code structuring - Code constructs are properly grouped under various packages\libraries, namesapces, classes. * Naming - Camel cased naming is followed. Names are kept simple, relevant and readable. 
+* Code structuring - Code constructs are properly grouped under various packages\libraries, namesapces, classes. 
+
+* Naming - Camel cased naming is followed. Names are kept simple, relevant and readable. 
 * Commenting standards - Inbuilt VS IDE code commenting features used for classes, methods, interfaces etc..
 * Unit testing - Exhaustive list of unit tests are written. TDD is followed. 
