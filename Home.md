@@ -17,4 +17,9 @@ The application can be cloned\downloaded and compiled to run.
 * The bank will not let the tokens of monetory transactions processed in non-monetory counters and vice versa.
 * Tokens at the counters will be reset at 12:00 AM everyday
 
+## Design standards followed
+### Patterns:
+* Factory method - For generating various types of tokens
+* Singleton - Vending machine, maintains the token list.
+
 
