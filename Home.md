@@ -28,7 +28,7 @@ The application follows the 'Producer\Consumer' model, hence it is required to e
 * Factory method - For generating various types of tokens
 * Singleton - Vending machine, maintains the token list.
 * Strategy - ITokenDistributor - It have various implementations (Uniform token distribution, Priority based 
-             token distribution to counters). Bank will perform this distribution based on the type of 
+             token distribution of tokens to counters). Bank will perform this distribution based on the type of 
              distributor injected at runtime.
 
 ### Principles
